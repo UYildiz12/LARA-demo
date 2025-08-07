@@ -17,7 +17,7 @@ An interactive audio learning platform featuring:
 
 ## Live Demo
 
-Visit the live demo at: [https://uyildiz12.github.io/LARA-demo/](https://uyildiz12.github.io/LARA-demo/)
+Visit the live demo at: [(https://lara-eosin.vercel.app/))
 
 ## Technologies
 
@@ -34,4 +34,5 @@ Visit the live demo at: [https://uyildiz12.github.io/LARA-demo/](https://uyildiz
 npm install
 npm run dev
 ```
+
 
