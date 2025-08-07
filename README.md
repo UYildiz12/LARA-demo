@@ -1,4 +1,4 @@
-# LARA - Learning Audio with Real-time Analytics
+# LARA - Learning Audio Recording Arts
 
 An interactive audio learning platform featuring:
 
@@ -34,6 +34,7 @@ Visit the live demo at: https://lara-eosin.vercel.app
 npm install
 npm run dev
 ```
+
 
 
 
