@@ -17,7 +17,7 @@ An interactive audio learning platform featuring:
 
 ## Live Demo
 
-Visit the live demo at: [(https://lara-eosin.vercel.app/))
+Visit the live demo at: https://lara-eosin.vercel.app
 
 ## Technologies
 
@@ -34,5 +34,6 @@ Visit the live demo at: [(https://lara-eosin.vercel.app/))
 npm install
 npm run dev
 ```
+
 
 
